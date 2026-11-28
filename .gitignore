@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Private screening history
+screening_history.csv
+
+# Generated model files and training outputs
+saved_models/
+training_artifacts/
+
+# Uncomment this if the dataset is private or cannot be shared
+# dataset_clean/
